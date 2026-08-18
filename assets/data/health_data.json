@@ -1,0 +1,190 @@
+{
+  "overview": {
+    "title": "Phenotype",
+    "conditionTitle": "Health Conditions Overview",
+    "bodyCallouts": [
+      { "text": "Chronics Lungs Problem", "tone": "bad", "side": "left", "bias": 0.30, "ax": 0.45, "ay": 0.28 },
+      { "text": "Knee Problems", "tone": "bad", "side": "left", "bias": 0.62, "ax": 0.46, "ay": 0.63 },
+      { "text": "Recovery slight pain in the left side neck", "tone": "good", "side": "right", "bias": 0.14, "ax": 0.53, "ay": 0.15, "action": "View in Details →" }
+    ],
+    "medication": {
+      "title": "Dopamine Levels During Physical Activity",
+      "yAxisLabel": "Mediation Stats",
+      "yMin": 50,
+      "yMax": 100,
+      "xMax": 120,
+      "legend": [
+        { "label": "Warm Up Phase", "color": "#54F08A" },
+        { "label": "Peak Activity", "color": "#F5A623" },
+        { "label": "Recovery Phase", "color": "#F0453E" }
+      ],
+      "series": [
+        {
+          "id": "dopamine",
+          "label": "Dopamine",
+          "points": [
+            { "x": 0, "y": 78 }, { "x": 10, "y": 92 }, { "x": 22, "y": 74 },
+            { "x": 35, "y": 58 }, { "x": 48, "y": 80 }, { "x": 58, "y": 78 },
+            { "x": 70, "y": 66 }, { "x": 82, "y": 57 }, { "x": 95, "y": 61 },
+            { "x": 104, "y": 52 }, { "x": 120, "y": 65 }
+          ]
+        },
+        {
+          "id": "serotonin",
+          "label": "Serotonin",
+          "points": [
+            { "x": 0, "y": 78 }, { "x": 10, "y": 92 }, { "x": 20, "y": 74 },
+            { "x": 30, "y": 60 }, { "x": 42, "y": 84 }, { "x": 50, "y": 79 },
+            { "x": 58, "y": 88 }, { "x": 66, "y": 80 }, { "x": 76, "y": 90 },
+            { "x": 88, "y": 62 }, { "x": 100, "y": 55 }, { "x": 110, "y": 74 },
+            { "x": 120, "y": 65 }
+          ]
+        }
+      ]
+    },
+    "dna": {
+      "title": "Hyperprolactinemia Score",
+      "subtitle": "From all projects",
+      "percent": 95,
+      "basis": "Based on hormone",
+      "aboutTitle": "ABOUT Hyperprolactinemia",
+      "aboutBody": "This condition is characterized by abnormally high levels of prolactin in the blood, which can result from various factors, including dopamine dysfunction, certain medications, or tumors of the pituitary gland (prolactinomas)."
+    },
+    "immune": {
+      "title": "Immune system strength",
+      "score": 30,
+      "recommendation": {
+        "title": "Immune System Recommendation:",
+        "bullets": [
+          "Maintaining a strong immune system is essential for overall health and protection against illness. We recommend:",
+          "Eating a balanced diet rich in fruits, vegetables, and proteins.",
+          "Staying hydrated and getting enough sleep (7–8 hours).",
+          "Regular exercise to boost immunity and reduce stress."
+        ]
+      },
+      "strengths": [
+        { "value": "0.05", "label": "HCV Antibody" }, { "value": "0.05", "label": "HCV Antibody" },
+        { "value": "0.05", "label": "HCV Antibody" }, { "value": "0.05", "label": "HCV Antibody" },
+        { "value": "0.05", "label": "HCV Antibody" }, { "value": "0.05", "label": "HCV Antibody" }
+      ],
+      "weaknesses": [
+        { "value": "0.05", "label": "HCV Antibody" }, { "value": "0.05", "label": "HCV Antibody" },
+        { "value": "0.05", "label": "HCV Antibody" }, { "value": "0.05", "label": "HCV Antibody" },
+        { "value": "0.05", "label": "HCV Antibody" }, { "value": "0.05", "label": "HCV Antibody" }
+      ]
+    }
+  },
+  "organs": [
+    {
+      "id": "heart",
+      "name": "Heart",
+      "accent": "#29D06A",
+      "overviewTitle": "Heart Conditions Overview",
+      "gaugeTitle": "Heart Condition",
+      "score": 76,
+      "callouts": [
+        { "text": "Better Cardiac Condition than Past.", "tone": "good", "side": "left", "bias": 0.32, "ax": 0.40, "ay": 0.48 },
+        { "text": "Recovery phase with mild discomfort noted", "tone": "good", "side": "right", "bias": 0.12, "ax": 0.58, "ay": 0.30, "action": "View in Details →" },
+        { "text": "Notice a minor blockage in the lower 4th chamber.", "tone": "bad", "side": "left", "bias": 0.66, "ax": 0.50, "ay": 0.60 }
+      ],
+      "recommendation": {
+        "title": "Heart Health Recommendation :",
+        "bullets": [
+          "Maintaining a healthy heart is essential for overall well-being and longevity.",
+          "Eating a heart-friendly diet rich in fruits, vegetables, whole grains, and lean proteins.",
+          "Reducing salt, sugar, and unhealthy fats to help manage blood pressure and cholesterol.",
+          "Staying active with regular cardiovascular exercise, addressing any concerns early.",
+          "Managing stress through relaxation techniques and maintaining balance."
+        ]
+      },
+      "strengths": [
+        { "value": "0.05", "label": "HCV Antibody" }, { "value": "0.05", "label": "HCV Antibody" },
+        { "value": "0.05", "label": "HCV Antibody" }, { "value": "0.05", "label": "HCV Antibody" },
+        { "value": "0.05", "label": "HCV Antibody" }, { "value": "0.05", "label": "HCV Antibody" }
+      ],
+      "weaknesses": [
+        { "value": "0.05", "label": "HCV Antibody" }, { "value": "0.05", "label": "HCV Antibody" },
+        { "value": "0.05", "label": "HCV Antibody" }, { "value": "0.05", "label": "HCV Antibody" },
+        { "value": "0.05", "label": "HCV Antibody" }, { "value": "0.05", "label": "HCV Antibody" }
+      ],
+      "riskTitle": "Chronic Heart Disease Risk Assessment",
+      "riskMetrics": [
+        { "name": "Mentzer", "subtitle": "12.3 - 15.5 secs", "value": "16.7", "status": "moderate", "detail": "mentzer" },
+        { "name": "HCV AntiBody", "subtitle": "< 0.389", "value": "56.6", "status": "good" },
+        { "name": "Apolipoprotine A1", "subtitle": "12.3 - 15.5 secs", "value": "14.9", "status": "risk" },
+        { "name": "Prothorombine Time", "subtitle": "12.3 - 15.5 secs", "value": "6.2", "status": "moderate" },
+        { "name": "HCV AntiBody", "subtitle": "< 0.389", "value": "26.0", "status": "good" },
+        { "name": "Immunoglobulim E2", "subtitle": "< 152.9 KUI/L", "value": "69", "status": "risk" }
+      ]
+    },
+    {
+      "id": "lungs",
+      "name": "Lungs",
+      "accent": "#E0B93A",
+      "overviewTitle": "Lungs Conditions Overview",
+      "gaugeTitle": "Lungs Condition",
+      "score": 66,
+      "callouts": [
+        { "text": "Better Respiration Condition than Past.", "tone": "good", "side": "left", "bias": 0.16, "ax": 0.44, "ay": 0.34 },
+        { "text": "Recovery phase with better oxygen Supply", "tone": "good", "side": "right", "bias": 0.30, "ax": 0.58, "ay": 0.44, "action": "View in Details →" },
+        { "text": "Notice a minor blockage in the lower.", "tone": "bad", "side": "left", "bias": 0.52, "ax": 0.46, "ay": 0.58 }
+      ],
+      "recommendation": {
+        "title": "Lungs Health Recommendation :",
+        "bullets": [
+          "Maintaining healthy lungs is essential for overall well-being and vitality.",
+          "Eating a lung-friendly diet rich in fruits, vegetables, whole grains, and antioxidants to support respiratory health.",
+          "Avoiding smoking, air pollution, and harmful chemicals to protect lung function.",
+          "Staying active with regular aerobic exercise, such as walking, swimming, or cycling, to strengthen lung capacity.",
+          "Practicing deep breathing exercises and maintaining good posture."
+        ]
+      },
+      "strengths": [
+        { "value": "0.05", "label": "HCV Antibody" }, { "value": "0.05", "label": "HCV Antibody" },
+        { "value": "0.05", "label": "HCV Antibody" }, { "value": "0.05", "label": "HCV Antibody" },
+        { "value": "0.05", "label": "HCV Antibody" }, { "value": "0.05", "label": "HCV Antibody" }
+      ],
+      "weaknesses": [
+        { "value": "0.05", "label": "HCV Antibody" }, { "value": "0.05", "label": "HCV Antibody" },
+        { "value": "0.05", "label": "HCV Antibody" }, { "value": "0.05", "label": "HCV Antibody" },
+        { "value": "0.05", "label": "HCV Antibody" }, { "value": "0.05", "label": "HCV Antibody" }
+      ],
+      "riskTitle": "Chronic lungs Disease Risk Assessment",
+      "riskMetrics": [
+        { "name": "Mentzer", "subtitle": "12.3 - 15.5 secs", "value": "16.7", "status": "moderate", "detail": "mentzer" },
+        { "name": "HCV AntiBody", "subtitle": "< 0.389", "value": "56.6", "status": "good" },
+        { "name": "Apolipoprotine A1", "subtitle": "12.3 - 15.5 secs", "value": "14.9", "status": "risk" },
+        { "name": "Prothorombine Time", "subtitle": "12.3 - 15.5 secs", "value": "6.2", "status": "moderate" },
+        { "name": "HCV AntiBody", "subtitle": "< 0.389", "value": "26.0", "status": "good" },
+        { "name": "Immunoglobulim E2", "subtitle": "< 152.9 KUI/L", "value": "69", "status": "risk" }
+      ]
+    }
+  ],
+  "metricDetails": {
+    "mentzer": {
+      "name": "Mentzer",
+      "value": 36.7,
+      "unit": "mcg/dl",
+      "statusLabel": "optimal",
+      "status": "moderate",
+      "min": 0,
+      "max": 100,
+      "ranges": [
+        { "color": "#FF5C55", "value": "< 4.46 mcg/dL", "name": "VERY LOW" },
+        { "color": "#E6D51E", "value": "< 6.46 mcg/dL", "name": "OPTIMAL" },
+        { "color": "#FF8A6B", "value": "< 8.46 mcg/dL", "name": "LOW" },
+        { "color": "#AFD62B", "value": "88.46 -9.2 mcg/dL", "name": "HIGH" },
+        { "color": "#F5C518", "value": "4.46 mcg/dL", "name": "MODERATE" },
+        { "color": "#23B24B", "value": "<10.46 -22.0 mg/dL", "name": "VERY HIGH" }
+      ],
+      "parametersTitle": "Parameters that are generally impacted by LDL Cholesterol:",
+      "parameters": [
+        { "title": "Diet (saturated fat, sugar intake)", "body": "Limit saturated fats and sugars to keep arteries clear and cholesterol in check." },
+        { "title": "Physical activity levels", "body": "Regular exercise strengthens the heart and improves circulation." },
+        { "title": "Body weight and waist circumference", "body": "Maintaining a healthy weight reduces strain on the heart and lowers risk factors." }
+      ],
+      "aboutTitle": "ABOUT LDL CHOLESTEROL",
+      "aboutBody": "LDL Cholesterol, often referred to as \"bad cholesterol,\" plays a key role in heart health. Elevated LDL levels can lead to the buildup of plaque in arteries, increasing the risk of heart disease and stroke. Key functions and impacts of LDL cholesterol in the body include regulating fat transport, supporting cell membranes, and influencing overall cardiovascular risk."
+    }
+  }
+}

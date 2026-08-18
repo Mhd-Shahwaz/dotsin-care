@@ -1,0 +1,36 @@
+name: dotsin_care
+description: "Health Data Hub — a Flutter showcase converting a complex Figma into clean, production-quality UI."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State management (Cubit/Bloc).
+  flutter_bloc: ^9.1.0
+  bloc: ^9.0.0
+  equatable: ^2.0.7
+
+  # Typography that matches the Figma display/body faces.
+  google_fonts: ^6.2.1
+  flutter_remix: ^0.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  bloc_test: ^10.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/organs/
+    - assets/images/body/
+    - assets/data/health_data.json
